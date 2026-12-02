@@ -1,3 +1,21 @@
+# Predicting Search Content Decay | FlyRank ML Capstone
+
+**Applied machine learning · Search intelligence · Leakage-aware evaluation**
+
+A Random Forest classifier for identifying search content at risk of decay, developed during the FlyRank ML internship using 30,000 anonymized content records.
+
+| Recall | Precision | Dataset |
+| :---: | :---: | :---: |
+| **95.7%** | **71.9%** | **30,000 records** |
+
+Evaluation uses a client-grouped holdout and excludes target-derived features. The rule-based baseline reached 4.7% recall and 79.3% precision on the same split. These are observed capstone results, not production impact claims.
+
+**[Read the research paper](https://beratbaspinar.github.io/flyrank-ml-internship/) · [Explore the capstone notebook](work/notebooks/capstone.ipynb)**
+
+The original internship starter documentation is preserved below.
+
+---
+
 # FlyRank ML Internship — Starter Repo
 
 **Applied Search Intelligence: Google Search Ranking & Discoverability**
